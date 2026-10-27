@@ -5,7 +5,7 @@
     "list": "https://gitlab.com/es-de/themes/themes-list/-/raw/master/themes.json",
     "fetched": "2026-10-27"
   },
-  "emusen": "null until the theme has been surveyed with EmuSen's loader",
+  "emusen": "Each theme's emusen object rates EmuSen's loader and scene against the theme's XML, surveyed 2026-10-27 at loader commit 87265dcf4: rating (full, minor, major or fails), missing (element.property pairs the scene does not draw; video.playback stands for video playback), notes. See README.md, Compatibility.",
   "themes": [
     {
       "name": "Adroit",
@@ -17,7 +17,24 @@
       "committed": "2026-02-28T20:12:15Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "textlist.letterCaseAutoCollections",
+          "textlist.letterCaseCustomCollections",
+          "textlist.selectedSecondaryBackgroundColor",
+          "video.audio",
+          "video.delay",
+          "video.fadeInTime",
+          "video.fadeInType",
+          "video.path",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. textlist.letterCaseAutoCollections, textlist.letterCaseCustomCollections, textlist.selectedSecondaryBackgroundColor)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -83,7 +100,21 @@
       "committed": "2026-01-23T15:46:35Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 1 other properties unmapped (e.g. carousel.imageCornerRadius)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -136,7 +167,29 @@
       "committed": "2026-10-01T16:40:12Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.defaultFolderImage",
+          "carousel.imageCornerRadius",
+          "carousel.imageInterpolation",
+          "carousel.letterCaseCustomCollections",
+          "carousel.systemNameSuffix",
+          "carousel.textSelectedColor",
+          "image.renderDuringTransitions",
+          "image.stationary",
+          "textlist.letterCaseAutoCollections",
+          "video.audio",
+          "video.cropPos",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone"
+        ],
+        "notes": "video elements show the still image only; 9 other properties unmapped (e.g. carousel.defaultFolderImage, carousel.imageCornerRadius, carousel.imageInterpolation)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -222,7 +275,16 @@
       "committed": "2025-08-10T02:49:28Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "minor",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "textlist.letterCaseAutoCollections",
+          "textlist.letterCaseCustomCollections"
+        ],
+        "notes": "2 other properties unmapped (e.g. textlist.letterCaseAutoCollections, textlist.letterCaseCustomCollections)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -270,7 +332,20 @@
       "committed": "2026-02-07T03:28:26Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "video.delay",
+          "video.interpolation",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -379,7 +454,21 @@
       "committed": "2025-11-25T23:57:11Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "textlist.selectorWidth",
+          "video.delay",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.imageInterpolation, helpsystem.originDimmed, helpsystem.posDimmed); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -429,7 +518,26 @@
       "committed": "2025-04-05T13:25:03Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.letterCaseAutoCollections",
+          "carousel.textSelectedBackgroundColor",
+          "carousel.textSelectedColor",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "video.delay",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 9 other properties unmapped (e.g. carousel.letterCaseAutoCollections, carousel.textSelectedBackgroundColor, carousel.textSelectedColor)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -456,7 +564,38 @@
       "committed": "2026-08-15T00:43:21Z",
       "licence": "CC0-1.0",
       "licence_from": "host",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "carousel.imageGradientType",
+          "carousel.imageInterpolation",
+          "carousel.itemStacking",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.brightness",
+          "image.stationary",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorImagePath",
+          "textlist.selectorWidth",
+          "video.brightness",
+          "video.cropPos",
+          "video.delay",
+          "video.fadeInTime",
+          "video.fadeInType",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 14 other properties unmapped (e.g. carousel.imageCornerRadius, carousel.imageGradientType, carousel.imageInterpolation); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -556,7 +695,22 @@
       "committed": "2026-03-31T16:44:21Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCropPos",
+          "carousel.imageInterpolation",
+          "video.audio",
+          "video.cropPos",
+          "video.delay",
+          "video.fadeInTime",
+          "video.path"
+        ],
+        "notes": "video elements show the still image only; 2 other properties unmapped (e.g. carousel.imageCropPos, carousel.imageInterpolation)"
+      },
       "variants": [
         "ZX Spectrum",
         "Commodore 64",
@@ -591,7 +745,33 @@
       "committed": "2025-11-09T13:28:56Z",
       "licence": "CC0-1.0",
       "licence_from": "host",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "carousel.imageInterpolation",
+          "carousel.itemStacking",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.brightness",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorImagePath",
+          "textlist.selectorWidth",
+          "video.brightness",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 12 other properties unmapped (e.g. carousel.imageCornerRadius, carousel.imageInterpolation, carousel.itemStacking); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -717,7 +897,23 @@
       "committed": "2025-11-08T16:24:27Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.systemNameSuffix",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "rating.interpolation"
+        ],
+        "notes": "video elements show the still image only; 8 other properties unmapped (e.g. carousel.systemNameSuffix, helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -811,7 +1007,21 @@
       "committed": "2025-04-07T22:48:12Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "video.audio",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 1 other properties unmapped (e.g. carousel.imageInterpolation)"
+      },
       "colorSchemes": [
         "Red",
         "Blue",
@@ -855,7 +1065,38 @@
       "committed": "2026-08-19T14:17:56Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.defaultFolderImage",
+          "carousel.imageBrightness",
+          "carousel.imageInterpolation",
+          "grid.imageBrightness",
+          "grid.textHorizontalScrolling",
+          "image.brightness",
+          "image.stationary",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorImagePath",
+          "textlist.selectorWidth",
+          "video.audio",
+          "video.brightness",
+          "video.cropPos",
+          "video.default",
+          "video.delay",
+          "video.fadeInTime",
+          "video.fadeInType",
+          "video.interpolation",
+          "video.path",
+          "video.pillarboxThreshold",
+          "video.pillarboxes",
+          "video.scanlines",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 10 other properties unmapped (e.g. carousel.defaultFolderImage, carousel.imageBrightness, carousel.imageInterpolation)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -960,7 +1201,32 @@
       "committed": "2025-09-04T05:55:47Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.renderDuringTransitions",
+          "image.stationary",
+          "text.stationary",
+          "textlist.letterCaseAutoCollections",
+          "textlist.letterCaseCustomCollections",
+          "textlist.selectedSecondaryBackgroundColor",
+          "video.fadeInTime",
+          "video.fadeInType",
+          "video.path",
+          "video.pillarboxes",
+          "video.stationary"
+        ],
+        "notes": "video elements show the still image only; 12 other properties unmapped (e.g. helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed, helpsystem.opacityDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1019,7 +1285,25 @@
       "committed": "2025-04-05T13:26:21Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "textlist.selectorImagePath",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 7 other properties unmapped (e.g. helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed, helpsystem.opacityDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10"
@@ -1054,7 +1338,21 @@
       "committed": "2025-12-17T10:46:37Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "carousel.systemNameSuffix",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.textColorDimmed",
+          "rating.interpolation",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 5 other properties unmapped (e.g. carousel.imageInterpolation, carousel.systemNameSuffix, helpsystem.iconColorDimmed); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1152,7 +1450,24 @@
       "committed": "2025-11-26T00:00:40Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "image.gameOverridePath",
+          "video.delay",
+          "video.fadeInTime",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.imageInterpolation, helpsystem.originDimmed, helpsystem.posDimmed); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1195,7 +1510,26 @@
       "committed": "2025-04-05T04:52:33Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.brightness",
+          "textlist.selectedSecondaryBackgroundColor",
+          "video.audio",
+          "video.delay",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 8 other properties unmapped (e.g. helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed, helpsystem.opacityDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1260,7 +1594,16 @@
       "committed": "2025-04-05T13:31:54Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "video.delay"
+        ],
+        "notes": "video elements show the still image only"
+      },
       "aspectRatios": [
         "16:9",
         "16:10"
@@ -1299,7 +1642,20 @@
       "committed": "2025-11-07T19:02:02Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "video.delay",
+          "video.interpolation",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1357,7 +1713,26 @@
       "committed": "2025-11-07T23:53:41Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.mipmap",
+          "video.cropPos",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone"
+        ],
+        "notes": "video elements show the still image only; 7 other properties unmapped (e.g. helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed, helpsystem.opacityDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1413,7 +1788,20 @@
       "committed": "2025-11-08T16:24:50Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "image.brightness",
+          "image.flipHorizontal",
+          "rating.interpolation",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.imageInterpolation, image.brightness, image.flipHorizontal)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1489,7 +1877,20 @@
       "committed": "2025-11-08T16:24:59Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "image.brightness",
+          "rating.interpolation",
+          "text.stationary",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.imageInterpolation, image.brightness, rating.interpolation)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1574,7 +1975,19 @@
       "committed": "2025-11-08T16:25:05Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.selectedItemOffset",
+          "carousel.systemNameSuffix",
+          "rating.interpolation",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. carousel.selectedItemOffset, carousel.systemNameSuffix, rating.interpolation)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1657,7 +2070,18 @@
       "committed": "2025-11-08T16:25:18Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "rating.interpolation",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 2 other properties unmapped (e.g. carousel.imageInterpolation, rating.interpolation)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1727,7 +2151,23 @@
       "committed": "2025-04-04T17:26:42Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "textlist.selectedSecondaryBackgroundColor",
+          "video.cropPos",
+          "video.delay"
+        ],
+        "notes": "video elements show the still image only; 6 other properties unmapped (e.g. helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed, helpsystem.originDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1822,7 +2262,16 @@
       "committed": "2025-05-17T21:57:34Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "video.delay"
+        ],
+        "notes": "video elements show the still image only"
+      },
       "aspectRatios": [
         "16:9",
         "16:10"
@@ -1864,7 +2313,23 @@
       "committed": "2025-05-17T21:58:15Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "textlist.selectorImagePath",
+          "video.delay"
+        ],
+        "notes": "video elements show the still image only; 7 other properties unmapped (e.g. helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed, helpsystem.opacityDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10"
@@ -1890,7 +2355,26 @@
       "committed": "2025-11-08T16:25:46Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.textColorDimmed",
+          "image.brightness",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorImagePath",
+          "video.brightness",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 5 other properties unmapped (e.g. helpsystem.iconColorDimmed, helpsystem.textColorDimmed, image.brightness)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -1969,7 +2453,22 @@
       "committed": "2025-11-08T16:26:18Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.systemNameSuffix",
+          "carousel.textSelectedColor",
+          "rating.interpolation",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. carousel.systemNameSuffix, carousel.textSelectedColor, rating.interpolation)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2073,7 +2572,25 @@
       "committed": "2026-06-30T10:47:42Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "grid.backgroundColorEnd",
+          "grid.selectorColorEnd",
+          "image.brightness",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorWidth",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 5 other properties unmapped (e.g. grid.backgroundColorEnd, grid.selectorColorEnd, image.brightness)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2151,7 +2668,31 @@
       "committed": "2025-11-07T23:43:16Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.itemDiagonalOffset",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.renderDuringTransitions",
+          "image.stationary",
+          "textlist.selectedSecondaryBackgroundColor",
+          "video.audio",
+          "video.delay",
+          "video.fadeInTime",
+          "video.path",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 10 other properties unmapped (e.g. carousel.itemDiagonalOffset, helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2238,7 +2779,26 @@
       "committed": "2025-11-08T16:25:57Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "rating.interpolation",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 7 other properties unmapped (e.g. carousel.imageInterpolation, helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2317,7 +2877,17 @@
       "committed": "2025-04-07T22:48:26Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "video.audio",
+          "video.interpolation"
+        ],
+        "notes": "video elements show the still image only"
+      },
       "aspectRatios": [
         "16:9",
         "4:3"
@@ -2386,7 +2956,24 @@
       "committed": "2026-06-27T22:15:40.000-07:00",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "grid.fadeAbovePrimary",
+          "image.renderDuringTransitions",
+          "image.stationary",
+          "video.delay",
+          "video.interpolation",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. grid.fadeAbovePrimary, image.renderDuringTransitions, image.stationary)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2462,7 +3049,26 @@
       "committed": "2026-01-24T23:53:41Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.letterCaseCustomCollections",
+          "carousel.selectedItemOffset",
+          "carousel.systemNameSuffix",
+          "carousel.textSelectedBackgroundColor",
+          "carousel.textSelectedColor",
+          "image.brightness",
+          "video.audio",
+          "video.brightness",
+          "video.delay",
+          "video.fadeInTime",
+          "video.path"
+        ],
+        "notes": "video elements show the still image only; 6 other properties unmapped (e.g. carousel.letterCaseCustomCollections, carousel.selectedItemOffset, carousel.systemNameSuffix)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2546,7 +3152,30 @@
       "committed": "2025-12-16T17:00:42Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.renderDuringTransitions",
+          "image.stationary",
+          "textlist.selectedSecondaryBackgroundColor",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 10 other properties unmapped (e.g. carousel.imageCornerRadius, helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2607,7 +3236,29 @@
       "committed": "2026-04-22T22:36:17Z",
       "licence": "CC0-1.0",
       "licence_from": "host",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "carousel.imageInterpolation",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorImagePath",
+          "textlist.selectorWidth",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 9 other properties unmapped (e.g. carousel.imageCornerRadius, carousel.imageInterpolation, helpsystem.iconColorDimmed); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2683,7 +3334,32 @@
       "committed": "2025-12-03T22:07:54Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.defaultFolderImage",
+          "carousel.imageCornerRadius",
+          "carousel.imageInterpolation",
+          "carousel.selectedItemOffset",
+          "helpsystem.backgroundColorEnd",
+          "helpsystem.backgroundGradientType",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.renderDuringTransitions",
+          "image.stationary",
+          "video.delay",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 14 other properties unmapped (e.g. carousel.defaultFolderImage, carousel.imageCornerRadius, carousel.imageInterpolation)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2759,7 +3435,18 @@
       "committed": "2025-05-17T21:58:58Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.defaultFolderImage",
+          "video.delay",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 1 other properties unmapped (e.g. carousel.defaultFolderImage)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2794,7 +3481,26 @@
       "committed": "2025-04-05T13:39:55Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.itemDiagonalOffset",
+          "carousel.letterCaseAutoCollections",
+          "carousel.textSelectedColor",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "video.delay",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 9 other properties unmapped (e.g. carousel.itemDiagonalOffset, carousel.letterCaseAutoCollections, carousel.textSelectedColor)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2836,7 +3542,21 @@
       "committed": "2026-03-08T21:20:28Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "minor",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "badges.stationary",
+          "carousel.fadeAbovePrimary",
+          "datetime.stationary",
+          "image.brightness",
+          "image.stationary",
+          "rating.stationary",
+          "text.stationary"
+        ],
+        "notes": "7 other properties unmapped (e.g. badges.stationary, carousel.fadeAbovePrimary, datetime.stationary)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2886,7 +3606,25 @@
       "committed": "2026-01-28T19:27:34Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "image.stationary",
+          "textlist.letterCaseAutoCollections",
+          "textlist.letterCaseCustomCollections",
+          "video.brightness",
+          "video.delay",
+          "video.fadeInTime",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. image.stationary, textlist.letterCaseAutoCollections, textlist.letterCaseCustomCollections)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -2968,7 +3706,16 @@
       "committed": "2025-07-09T17:41:12Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "minor",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "textlist.letterCaseAutoCollections",
+          "textlist.letterCaseCustomCollections"
+        ],
+        "notes": "2 other properties unmapped (e.g. textlist.letterCaseAutoCollections, textlist.letterCaseCustomCollections)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3009,7 +3756,21 @@
       "committed": "2025-04-05T14:00:52Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "image.renderDuringTransitions",
+          "image.stationary",
+          "textlist.selectorImagePath",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. image.renderDuringTransitions, image.stationary, textlist.selectorImagePath)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3062,7 +3823,17 @@
       "committed": "2026-01-07T18:46:00Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "minor",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "carousel.letterCaseAutoCollections",
+          "image.stationary",
+          "text.stationary"
+        ],
+        "notes": "3 other properties unmapped (e.g. carousel.letterCaseAutoCollections, image.stationary, text.stationary)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3118,7 +3889,25 @@
       "committed": "2026-09-30T23:07:02Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "fails",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "carousel.itemDiagonalOffset",
+          "carousel.itemStacking",
+          "carousel.textBackgroundCornerRadius",
+          "carousel.textSelectedBackgroundColor",
+          "video.delay",
+          "video.interpolation",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes"
+        ],
+        "notes": "unknown property carousel.itemLinearScale, carousel.itemLinearSpacing is refused by the loader; video elements show the still image only; 5 other properties unmapped (e.g. carousel.imageCornerRadius, carousel.itemDiagonalOffset, carousel.itemStacking)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3149,7 +3938,24 @@
       "committed": "2025-04-05T14:04:58Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "image.stationary",
+          "textlist.letterCaseAutoCollections",
+          "textlist.letterCaseCustomCollections",
+          "textlist.selectorImagePath",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. image.stationary, textlist.letterCaseAutoCollections, textlist.letterCaseCustomCollections)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3201,7 +4007,31 @@
       "committed": "2026-01-01T08:58:17Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "carousel.selectedItemOffset",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "image.brightness",
+          "image.mipmap",
+          "textlist.selectorImagePath",
+          "video.audio",
+          "video.default",
+          "video.delay",
+          "video.path",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 11 other properties unmapped (e.g. carousel.imageCornerRadius, carousel.selectedItemOffset, helpsystem.fontSizeDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3287,7 +4117,29 @@
       "committed": "2026-05-31T19:36:05Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.defaultFolderImage",
+          "carousel.imageCornerRadius",
+          "carousel.selectedItemOffset",
+          "carousel.textBackgroundCornerRadius",
+          "video.audio",
+          "video.delay",
+          "video.fadeInTime",
+          "video.fadeInType",
+          "video.interpolation",
+          "video.iterationCount",
+          "video.path",
+          "video.pillarboxes",
+          "video.stationary",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.defaultFolderImage, carousel.imageCornerRadius, carousel.selectedItemOffset)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3350,7 +4202,22 @@
       "committed": "2026-10-11T19:30:29Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.textColorDimmed",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. carousel.imageInterpolation, helpsystem.iconColorDimmed, helpsystem.textColorDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3400,7 +4267,19 @@
       "committed": "2025-11-08T16:26:31Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.textColorDimmed",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 2 other properties unmapped (e.g. helpsystem.iconColorDimmed, helpsystem.textColorDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3499,7 +4378,23 @@
       "committed": "2025-05-17T22:04:03Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "image.brightness",
+          "image.stationary",
+          "video.delay",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. carousel.imageCornerRadius, image.brightness, image.stationary)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3564,7 +4459,26 @@
       "committed": "2025-04-05T14:07:19Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "carousel.letterCaseAutoCollections",
+          "carousel.letterCaseCustomCollections",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "video.delay",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 9 other properties unmapped (e.g. carousel.imageInterpolation, carousel.letterCaseAutoCollections, carousel.letterCaseCustomCollections)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10"
@@ -3608,7 +4522,19 @@
       "committed": "2026-08-18T03:39:13Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.itemStacking",
+          "carousel.selectedItemOffset",
+          "video.delay",
+          "video.fadeInTime"
+        ],
+        "notes": "video elements show the still image only; 2 other properties unmapped (e.g. carousel.itemStacking, carousel.selectedItemOffset)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3699,7 +4625,23 @@
       "committed": "2025-10-23T03:07:04Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "video.delay",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 6 other properties unmapped (e.g. helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed, helpsystem.opacityDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3754,7 +4696,26 @@
       "committed": "2025-11-08T16:26:42Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.systemNameSuffix",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "rating.interpolation",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 7 other properties unmapped (e.g. carousel.systemNameSuffix, helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3833,7 +4794,24 @@
       "committed": "2026-01-22T13:04:56Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.systemNameSuffix",
+          "helpsystem.fontSizeDimmed",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.opacityDimmed",
+          "helpsystem.originDimmed",
+          "helpsystem.posDimmed",
+          "helpsystem.textColorDimmed",
+          "rating.interpolation",
+          "video.audio"
+        ],
+        "notes": "video elements show the still image only; 8 other properties unmapped (e.g. carousel.systemNameSuffix, helpsystem.fontSizeDimmed, helpsystem.iconColorDimmed); uses wheel carousels"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -3922,7 +4900,21 @@
       "committed": "2023-07-27T22:53:49Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "image.brightness",
+          "video.audio",
+          "video.brightness",
+          "video.delay",
+          "video.interpolation",
+          "video.scanlines"
+        ],
+        "notes": "video elements show the still image only; 1 other properties unmapped (e.g. image.brightness)"
+      },
       "variants": [
         "Default background | Images behind game list",
         "Default background | Videos behind game list",
@@ -3970,7 +4962,21 @@
       "committed": "2025-11-08T16:27:02Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorWidth",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 2 other properties unmapped (e.g. textlist.selectorHorizontalOffset, textlist.selectorWidth)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -4043,7 +5049,30 @@
       "committed": "2025-12-12T23:16:47Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.selectedItemOffset",
+          "carousel.systemNameSuffix",
+          "carousel.textSelectedColor",
+          "grid.selectorColorEnd",
+          "grid.selectorGradientType",
+          "image.stationary",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorWidth",
+          "video.delay",
+          "video.fadeInTime",
+          "video.fadeInType",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 8 other properties unmapped (e.g. carousel.selectedItemOffset, carousel.systemNameSuffix, carousel.textSelectedColor)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -4125,7 +5154,25 @@
       "committed": "2025-09-29T18:54:11Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "carousel.imageCropPos",
+          "textlist.letterCaseAutoCollections",
+          "textlist.letterCaseCustomCollections",
+          "video.delay",
+          "video.fadeInType",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.imageCornerRadius, carousel.imageCropPos, textlist.letterCaseAutoCollections)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -4186,7 +5233,21 @@
       "committed": "2025-11-08T16:27:12Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageColorEnd",
+          "rating.interpolation",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 2 other properties unmapped (e.g. carousel.imageColorEnd, rating.interpolation)"
+      },
       "aspectRatios": [
         "16:9_vertical",
         "16:10_vertical",
@@ -4264,7 +5325,23 @@
       "committed": "2026-10-13T01:10:42Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.letterCaseAutoCollections",
+          "image.brightness",
+          "textlist.selectorWidth",
+          "video.delay",
+          "video.interpolation",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. carousel.letterCaseAutoCollections, image.brightness, textlist.selectorWidth)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -4324,7 +5401,23 @@
       "committed": "2025-11-08T16:27:43Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageColorEnd",
+          "rating.interpolation",
+          "textlist.selectorHorizontalOffset",
+          "textlist.selectorImagePath",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.imageColorEnd, rating.interpolation, textlist.selectorHorizontalOffset)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -4412,7 +5505,25 @@
       "committed": "2026-10-11T14:31:17Z",
       "licence": "MIT",
       "licence_from": "host",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "carousel.selectedItemOffset",
+          "image.stationary",
+          "rating.interpolation",
+          "video.cropPos",
+          "video.iterationCount",
+          "video.onIterationsDone",
+          "video.pillarboxes",
+          "video.stationary",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.imageCornerRadius, carousel.selectedItemOffset, image.stationary)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -4497,7 +5608,24 @@
       "committed": "2026-08-17T12:35:34Z",
       "licence": null,
       "licence_from": null,
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "grid.fadeAbovePrimary",
+          "grid.textHorizontalScrolling",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.textColorDimmed",
+          "image.brightness",
+          "image.stationary",
+          "text.stationary",
+          "video.delay",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 7 other properties unmapped (e.g. grid.fadeAbovePrimary, grid.textHorizontalScrolling, helpsystem.iconColorDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -4587,7 +5715,23 @@
       "committed": "2026-09-03T20:30:06Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "LICENSE file",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageInterpolation",
+          "helpsystem.iconColorDimmed",
+          "helpsystem.textColorDimmed",
+          "rating.interpolation",
+          "video.delay",
+          "video.interpolation",
+          "video.pillarboxThreshold",
+          "video.pillarboxes"
+        ],
+        "notes": "video elements show the still image only; 4 other properties unmapped (e.g. carousel.imageInterpolation, helpsystem.iconColorDimmed, helpsystem.textColorDimmed)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",
@@ -4639,7 +5783,25 @@
       "committed": "2026-02-28T20:22:11Z",
       "licence": "CC-BY-NC-SA",
       "licence_from": "README",
-      "emusen": null,
+      "emusen": {
+        "rating": "major",
+        "surveyed": "2026-10-27",
+        "loader": "87265dcf4",
+        "missing": [
+          "video.playback",
+          "carousel.imageCornerRadius",
+          "carousel.textBackgroundCornerRadius",
+          "image.stationary",
+          "video.audio",
+          "video.delay",
+          "video.fadeInTime",
+          "video.fadeInType",
+          "video.path",
+          "video.stationary",
+          "video.videoCornerRadius"
+        ],
+        "notes": "video elements show the still image only; 3 other properties unmapped (e.g. carousel.imageCornerRadius, carousel.textBackgroundCornerRadius, image.stationary)"
+      },
       "aspectRatios": [
         "16:9",
         "16:10",

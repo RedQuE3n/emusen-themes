@@ -21,6 +21,24 @@ The themes were first gathered from ES-DE's theme list (`gitlab.com/es-de/themes
 index follows; the screenshots stay in that list's repository and are linked, not copied. Moving a theme to a newer
 commit is a change to its submodule and its entry, made once the new commit has been checked.
 
+## Compatibility
+
+Each entry of `themes.json` carries an `emusen` object: how well EmuSen's big picture mode draws the theme, read from the
+theme's XML at its pinned commit against the loader and the scene as they stood on the date given (`surveyed`, `loader`).
+Images, fonts and sound are not read; the rating is about the layout, not the artwork.
+
+| Rating | Meaning |
+|---|---|
+| `full` | every element and property the theme uses is drawn |
+| `minor` | only cosmetic properties are missing; the theme reads and navigates correctly |
+| `major` | something that matters is missing, such as video playback or a carousel type |
+| `fails` | the loader would refuse the theme |
+
+`missing` lists the `element.property` pairs the scene does not draw. `video.playback` stands for the video element itself,
+which shows its still image until playback is built. The survey, its method and the work that would raise every theme to
+`full` are in `EmuSen_BigPicture.md` §47 of the EmuSen manual. A rating is a snapshot: it is surveyed again when the
+loader or scene changes.
+
 ## Licences
 
 **Each theme is under its own licence**, in its folder, and that licence governs it alone. Many ES-DE themes are under
