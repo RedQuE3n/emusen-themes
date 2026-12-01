@@ -1,11 +1,15 @@
 {
   "pack": "eclipse-console-art",
-  "version": 2,
+  "version": 3,
   "size": [
     640,
     1200
   ],
   "consoles": {
+    "all": {
+      "file": "all.png",
+      "game": "Metroid: Zero Mission / Final Fantasy X / Star Fox 64 / Crazy Taxi"
+    },
     "nes": {
       "file": "nes.png",
       "game": "The Legend of Zelda"
