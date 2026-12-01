@@ -1,0 +1,74 @@
+{
+  "pack": "eclipse-console-art",
+  "version": 1,
+  "size": [
+    640,
+    1200
+  ],
+  "consoles": {
+    "nes": {
+      "file": "nes.png",
+      "game": "The Legend of Zelda"
+    },
+    "snes": {
+      "file": "snes.png",
+      "game": "Donkey Kong Country"
+    },
+    "gb": {
+      "file": "gb.png",
+      "game": "Kirby's Dream Land"
+    },
+    "gbc": {
+      "file": "gbc.png",
+      "game": "Wario Land 3"
+    },
+    "n64": {
+      "file": "n64.png",
+      "game": "Star Fox 64"
+    },
+    "sms": {
+      "file": "sms.png",
+      "game": "Wonder Boy III: The Dragon's Trap"
+    },
+    "sg1000": {
+      "file": "sg1000.png",
+      "game": "Flicky"
+    },
+    "md": {
+      "file": "md.png",
+      "game": "Sonic the Hedgehog 3"
+    },
+    "mcd": {
+      "file": "mcd.png",
+      "game": "Lunar: The Silver Star"
+    },
+    "32x": {
+      "file": "32x.png",
+      "game": "Virtua Racing Deluxe"
+    },
+    "saturn": {
+      "file": "saturn.png",
+      "game": "NiGHTS into Dreams..."
+    },
+    "dreamcast": {
+      "file": "dreamcast.png",
+      "game": "Crazy Taxi"
+    },
+    "psx": {
+      "file": "psx.png",
+      "game": "Spyro the Dragon"
+    },
+    "ps2": {
+      "file": "ps2.png",
+      "game": "Final Fantasy X"
+    },
+    "gba": {
+      "file": "gba.png",
+      "game": "Metroid: Zero Mission"
+    },
+    "gc": {
+      "file": "gc.png",
+      "game": "Pikmin"
+    }
+  }
+}

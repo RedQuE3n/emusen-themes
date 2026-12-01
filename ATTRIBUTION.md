@@ -76,3 +76,7 @@ names one, and nothing of that theme may be copied here.
 | X-Grid | Ugur Kinik | none stated | [ugurkinik/x-grid-es-de](https://github.com/ugurkinik/x-grid-es-de) at `736fb10e8601` | 2026-10-27 |
 | X20s | ShaolinSnake96 | CC BY-NC-SA (LICENSE file) | [ShaolinSnake96/x20s-es-de](https://github.com/ShaolinSnake96/x20s-es-de) at `ae5642bc0010` | 2026-10-27 |
 | XMB Menu | InitialDin and ant | CC BY-NC-SA (README) | [anthonycaccese/xmb-menu-es-de](https://github.com/anthonycaccese/xmb-menu-es-de) at `afe3b7b61cb2` | 2026-10-27 |
+
+## Packs
+
+- `packs/eclipse-console-art/`: vertical `640×1200` gameplay screenshot slices (`nes`, `snes`, `gb`, `gbc`, `n64`, `sms`, `sg1000`, `md`, `mcd`, `32x`, `saturn`, `dreamcast`, `psx`, `ps2`, `gba`, `gc`) sourced from [`libretro-thumbnails`](https://github.com/libretro-thumbnails) `Named_Snaps` (added 2026-12-01).

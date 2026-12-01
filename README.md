@@ -15,6 +15,7 @@ others in their authors' own repositories. None is bundled with the program.
 - `upstream/<theme>/`: each theme as a git submodule, a link to its authors' repository at that commit. Nothing of a
   theme is copied here; it is downloaded from its authors. `git submodule update --init upstream/<theme>` fetches one.
 - `themes/<theme>/`: a theme made for EmuSen, kept here in full with its own `LICENSE`.
+- `packs/eclipse-console-art/`: curated high-resolution vertical gameplay slices (`640×1200` RGBA PNGs and `manifest.json`) for Eclipse's Console Selection monoliths, fetched cleanly by EmuSen into the player's media store.
 - `ATTRIBUTION.md` lists every theme, its authors, its licence, and the commit linked.
 
 The themes were first gathered from ES-DE's theme list (`gitlab.com/es-de/themes/themes-list`), whose `themes.json` this
